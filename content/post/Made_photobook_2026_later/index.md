@@ -1,6 +1,6 @@
 +++
 date = '2026-12-01T10:38:46+09:00'
-draft = true
+draft = false
 title = '2026年後期のフォトブックを作った話'
 slug = 'Made_photobook_2026_later'
 tags = ["photobook"]
