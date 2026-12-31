@@ -72,8 +72,12 @@ DMに直接投稿されたため、省略。
 
 <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">てっみえさんからのコミッションが帰ってきました〜 幽霊の質感が良いのとほっぺたがもちもちしてそうで素晴らしいです！ 本当にありがとうございました！ <a href="https://t.co/tvRprWsSST">pic.twitter.com/tvRprWsSST</a></p>&mdash; tyakuma (@4KpB5_u_44dyr2b) <a href="https://twitter.com/4KpB5_u_44dyr2b/status/2030270111094132742?ref_src=twsrc%5Etfw">March 7, 2026</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 
-<blockquote class="twitter-tweet"><p lang="da" dir="ltr">Skeb。 <a href="https://t.co/YwmwE502uj">pic.twitter.com/YwmwE502uj</a></p>&mdash; 仂ｲｶ (@ikasyuumai) <a href="https://twitter.com/ikasyuumai/status/2021597718401949726?ref_src=twsrc%5Etfw">February 11, 2026</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
-
+{{< ogp 
+  url="https://skeb.jp/@ikasyuumai/works/284" 
+  image="https://si.imgix.net/11d995d3/uploads/origins/e4ba0154-982e-4797-837e-a7906f0ebb5d?bg=%23fff&auto=format&fm=webp&w=800&s=b4bf994d326ed97f25e79ead05a11af3" 
+  title="" 
+  creator="仂ｲｶ" 
+>}}
 ### デュラハンのプラチナちゃん
 <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">これは首が取れるプラチナちゃん<a href="https://twitter.com/4KpB5_u_44dyr2b?ref_src=twsrc%5Etfw">@4KpB5_u_44dyr2b</a><br><br>PIXIVリクエストありがとうございました😭<br>アニメポスター風にしようと思い立って、ちょっと暴走しましたごめんなさい…<a href="https://twitter.com/hashtag/VRC%E3%82%A4%E3%83%A9%E3%82%B9%E3%83%88?src=hash&amp;ref_src=twsrc%5Etfw">#VRCイラスト</a><a href="https://twitter.com/hashtag/%E3%83%97%E3%83%A9%E3%83%81%E3%83%8A?src=hash&amp;ref_src=twsrc%5Etfw">#プラチナ</a> <a href="https://t.co/at4dtz2HEg">https://t.co/at4dtz2HEg</a> <a href="https://t.co/3SsU3I0CtQ">pic.twitter.com/3SsU3I0CtQ</a></p>&mdash; ヤンキモ (@yankeemotor) <a href="https://twitter.com/yankeemotor/status/1840005608315203785?ref_src=twsrc%5Etfw">September 28, 2024</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 
